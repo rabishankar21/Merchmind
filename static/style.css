@@ -1,0 +1,21 @@
+body {
+    background: linear-gradient(135deg, #020617, #0f172a);
+    color: white;
+}
+
+.neon-title {
+    color: #00ffff;
+    text-shadow: 0 0 10px #00ffff;
+}
+
+.kpi {
+    background: #111827;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 0 10px #00ffff33;
+}
+
+.copilot {
+    background: #111827;
+    border-radius: 15px;
+}
