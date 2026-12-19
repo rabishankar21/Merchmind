@@ -37,12 +37,6 @@ Upload your inventory CSV to get real-time KPI metrics, automated pricing/restoc
 | :---: | :---: |
 | ![MerchMind AI Dark Theme](screenshots/dark-theme.png) | ![MerchMind AI Light Theme](screenshots/light-theme.png) |
 
-### Responsive Mobile View
-
-<p align="center">
-  <img src="screenshots/responsive-mobile.png" alt="MerchMind AI Responsive Mobile View" width="280">
-</p>
-
 ---
 
 ## Tech Stack
